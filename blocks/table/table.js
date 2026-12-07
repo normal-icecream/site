@@ -55,7 +55,7 @@ function buildPickupDaysAndTimes(scheduleByDay, todayInput = new Date()) {
 
   const formatDateMMDDYY = (date) => {
     const month = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-    const mm = String(date.getMonth() + 1).padStart(2, '0');
+    const mm = String(date.getMonth()).padStart(2, '0');
     const dd = String(date.getDate()).padStart(2, '0');
     const yy = String(date.getFullYear());
 
