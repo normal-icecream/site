@@ -113,6 +113,7 @@ export async function decorateCatering(main) {
     const name = formData.find((data) => data.field === 'name').value;
     const companyName = formData.find((data) => data.field === 'companyName').value;
     const location = formData.find((data) => data.field === 'location').value;
+    const region = formData.find((data) => data.field === 'orderRegion').value;
     const eventType = formData.find((data) => data.field === 'eventType').value;
     const email = formData.find((data) => data.field === 'email').value;
     const numOfPeople = formData.find((data) => data.field === 'numOfPeople').value;
@@ -122,7 +123,7 @@ export async function decorateCatering(main) {
 
     const subject = encodeURIComponent('catering request');
     const body = encodeURIComponent(
-      `Name: ${name}\nCompany Name: ${companyName}\nLocation: ${location}\nEvent Type: ${eventType}\nEmail: ${email}\nNumber of People: ${numOfPeople}\nEvent Date: ${date}\nEvent Time: ${time}\nProduct Interest: ${productInterest}`,
+      `Name: ${name}\nCompany Name: ${companyName}\nLocation: ${location}\nRegion: ${region}\nEvent Type: ${eventType}\nEmail: ${email}\nNumber of People: ${numOfPeople}\nEvent Date: ${date}\nEvent Time: ${time}\nProduct Interest: ${productInterest}`,
     );
 
     const mailtoLink = `mailto:catering@normal.club;tatiana@normal.club?subject=${subject}&body=${body}`;
