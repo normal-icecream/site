@@ -27,6 +27,22 @@ const fields = [
     required: true,
   },
   {
+    type: 'select',
+    label: 'Region',
+    name: 'orderRegion',
+    placeholder: 'Select area',
+    options: [
+      {
+        label: 'salt lake city',
+        value: 'salt-lake-city',
+      },
+      {
+        label: 'los angeles',
+        value: 'los-angeles',
+      },
+    ]
+  },
+  {
     type: 'input',
     label: 'Type of event',
     name: 'eventType',
