@@ -40,7 +40,8 @@ const fields = [
         label: 'los angeles',
         value: 'los-angeles',
       },
-    ]
+    ],
+    required: true,
   },
   {
     type: 'input',
